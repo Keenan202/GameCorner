@@ -1,0 +1,22 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
+package entity;
+
+/**
+ *
+ * @author Lenovo
+ */
+public class Laporan {
+    private String periode;
+    private String isiLaporan;
+
+    public Laporan(String periode, String isiLaporan) {
+        this.periode = periode;
+        this.isiLaporan = isiLaporan;
+    }
+
+    public String getIsiLaporan() { return isiLaporan; }
+}
+
